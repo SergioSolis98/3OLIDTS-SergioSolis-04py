@@ -1,0 +1,21 @@
+Nombres: Sergio
+Apellidos: solis
+Edad: 27 anos
+Estatura: 183
+Telefono: 9611514938
+Genero: Hombre
+
+Nombres: Sergio
+Apellidos: Solis
+Edad: 27 anos
+Estatura: 183
+Telefono: 9611514938
+Genero: Hombre
+
+Nombres: Sergio
+Apellidos: Solis
+Edad: 27 anos
+Estatura: 1.83
+Telefono: 9611514938
+Genero: Hombre
+

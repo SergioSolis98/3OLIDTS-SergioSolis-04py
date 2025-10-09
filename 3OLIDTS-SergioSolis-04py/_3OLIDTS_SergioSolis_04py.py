@@ -1,7 +1,28 @@
-from ast import Delete
 import tkinter as tk
 from tkinter import messagebox
+import mysql.connector
+import re
 ###Definicion de funciones
+def insertarRegistro(nombre, apellidos, telefono, estatura, edad, genero):
+    try:
+        conexion = mysql.connector.Connect(
+            host="localhost",
+            user="root",
+            password="root",
+            database="formulario3oo",
+            port="3306"
+            )
+
+        cursor = conexion.cursor()
+        stringQuery= "INSERT INTO registro (nombre, apellidos, telefono, estatura, edad, genero) VALUES (%s, %s, %s, %s, %s, %s)"
+        valores = nombre, apellidos, telefono, estatura, edad, genero
+        cursor.execute(stringQuery, valores)
+        conexion.commit()
+        cursor.close()
+        conexion.close()
+        messagebox.showinfo("Insercion correcta", "Datos insertados correctamente en la base de datos.")
+    except mysql.connector.Error as err:
+        messagebox.showerror("Error en la base de datos", f"Error al insertar datos: {err}")
 def limpiar_campos():
     tbNombre.delete(0, tk.END)
     tbApellidos.delete(0, tk.END)
@@ -33,7 +54,7 @@ def guardar_valores():
         with open ("3O2025.txt","a") as archivo:
             archivo.write(datos + "\n\n")
 
-        messagebox.showinfo ("Informacion", "Datos gurdados con exito: \n\n" + datos)
+        messagebox.showinfo("Informacion", "Datos guardados con exito: \n\n" + datos)
 
         borrar_fun()
 
@@ -44,11 +65,12 @@ def es_entero_valido(valor):
         int(valor)
         return True
     except ValueError:
+        messagebox.showerror("Error edad", "Por favor, ingrese un numero entero valido en el campo de edad.")
         return False
 
 def es_decimal_valido(valor):
     try:
-        int (valor)
+        float(valor)
         return True
     except ValueError:
         return False
@@ -57,7 +79,7 @@ def es_entero_valido_de_10_digitos(valor):
     return valor.isdigit() and len(valor) == 10
 
 def es_texto_valido(valor):
-    return bool(re.match("^[a-zA-Z\s]+$", valor))
+    return bool(re.match("^[a-zA-Z\\s]+$", valor))
 ###Creacion de la ventana principal
 ventana = tk.Tk()
 ventana.geometry("400x400")
