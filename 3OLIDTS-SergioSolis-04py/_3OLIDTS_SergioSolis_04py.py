@@ -8,7 +8,7 @@ def insertarRegistro(nombre, apellidos, telefono, estatura, edad, genero):
         conexion = mysql.connector.Connect(
             host="localhost",
             user="root",
-            password="root",
+            password="",
             database="formulario3oo",
             port="3306"
             )
@@ -53,6 +53,7 @@ def guardar_valores():
 
         with open ("3O2025.txt","a") as archivo:
             archivo.write(datos + "\n\n")
+            insertarRegistro(nombres, apellidos, telefono, estatura, edad, genero)
 
         messagebox.showinfo("Informacion", "Datos guardados con exito: \n\n" + datos)
 

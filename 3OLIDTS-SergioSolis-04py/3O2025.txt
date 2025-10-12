@@ -1,21 +1,35 @@
 Nombres: Sergio
-Apellidos: solis
-Edad: 27 anos
-Estatura: 183
-Telefono: 9611514938
-Genero: Hombre
-
-Nombres: Sergio
 Apellidos: Solis
 Edad: 27 anos
 Estatura: 183
 Telefono: 9611514938
 Genero: Hombre
 
-Nombres: Sergio
-Apellidos: Solis
-Edad: 27 anos
-Estatura: 1.83
-Telefono: 9611514938
+Nombres: Adriana
+Apellidos: Martinez Lechuga
+Edad: 28 anos
+Estatura: 151
+Telefono: 7221602842
+Genero: Mujer
+
+Nombres: Gerardo
+Apellidos: Aguirre
+Edad: 28 anos
+Estatura: 1.70
+Telefono: 9613598283
+Genero: Hombre
+
+Nombres: Adrian Eduardo
+Apellidos: Solis Diaz
+Edad: 12 anos
+Estatura: 1.68
+Telefono: 9613656377
+Genero: Hombre
+
+Nombres: Felix Eduardo
+Apellidos: Toledo Grajales
+Edad: 19 anos
+Estatura: 1.69
+Telefono: 9613699928
 Genero: Hombre
 
